@@ -1,97 +1,111 @@
 <!DOCTYPE html>
-<!-- doctype = this is a modern HTML page -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- charset = letters display correctly -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- viewport = page fits phone screens properly -->
   <title>Waqas Ali — Web Designer for Small Businesses</title>
-  <meta name="description" content="I build websites for small businesses. Your services, prices, reviews and directions, all in one place and easy to find on a phone.">
+  <meta name="description" content="I build websites for small businesses. 17 live sample websites across 17 kinds of businesses. Your services, prices, reviews and directions, all in one place and easy to find on a phone. Free sample homepage first.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ===== Top bar / navigation ===== -->
+  <!-- ===== Top bar ===== -->
   <header class="topbar">
-    <a class="logo" href="#top">Waqas<span>Ali</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <a class="logo" href="#top">Waqas<em>Ali</em></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
     <nav class="nav" id="mainNav">
       <a href="#services">Services</a>
       <a href="#work">My Work</a>
       <a href="#about">About</a>
+      <a href="#how">How It Works</a>
       <a class="nav-cta" href="https://ig.me/m/waqasali.webdesign" target="_blank" rel="noopener">Contact Me</a>
     </nav>
   </header>
 
-  <!-- ===== Hero: the first thing a visitor sees ===== -->
+  <!-- ===== Hero ===== -->
   <section class="hero" id="top">
-    <div class="hero-text reveal">
-      <p class="hero-badge">Web designer for small businesses</p>
-      <h1>I build websites for small businesses that <em>actually bring in customers.</em></h1>
-      <p class="hero-sub">Think about how people find a small business these days — they Google it on their phone. If the website is old, slow, or just not there, they move on to the next place. I make sure that doesn't happen to you: a clean, fast site with your services, prices, reviews and directions, all easy to find.</p>
-      <div class="hero-btns">
-        <a class="btn btn-main" href="#work">See My Work</a>
-        <a class="btn btn-ghost" href="https://ig.me/m/waqasali.webdesign" target="_blank" rel="noopener">Get a Free Sample</a>
+    <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-text reveal">
+        <p class="hero-badge">Web designer for small businesses</p>
+        <h1>I build websites for small businesses that <em>actually bring in customers.</em></h1>
+        <p class="hero-sub">Think about how people find a small business these days — they Google it on their phone. If the website is old, slow, or just not there, they move on to the next place. I make sure that doesn't happen to you: a clean, fast site with your services, prices, reviews and directions, all easy to find.</p>
+        <div class="hero-btns">
+          <a class="btn btn-gold" href="#work">See My Work</a>
+          <a class="btn btn-ghost" href="https://ig.me/m/waqasali.webdesign" target="_blank" rel="noopener">Get a Free Sample</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4.5,12.5 9.5,17.5 19.5,6.5"/></svg> Made for phones first</li>
+          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4.5,12.5 9.5,17.5 19.5,6.5"/></svg> Ready within days</li>
+          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4.5,12.5 9.5,17.5 19.5,6.5"/></svg> Price agreed before I start</li>
+        </ul>
       </div>
-      <div class="hero-points">
-        <span>✓ Made for phones first</span>
-        <span>✓ Ready within days</span>
-        <span>✓ Price agreed before I start</span>
+      <div class="hero-photo reveal" style="--d:.12s">
+        <img src="waqas.jpg" alt="Waqas Ali, web designer, at his desk">
+        <div class="photo-card">
+          <strong>Waqas Ali</strong>
+          <small>Web Designer</small>
+        </div>
       </div>
     </div>
-    <div class="hero-photo reveal">
-      <img src="waqas.jpg" alt="Waqas Ali, web designer, at his desk">
-      <div class="photo-card">
-        <strong>Waqas Ali</strong>
-        <small>Web Designer</small>
+    <!-- Stats band: plain, checkable facts -->
+    <div class="stats reveal" style="--d:.18s">
+      <div class="stat">
+        <span class="stat-num" data-count="17">17</span>
+        <span class="stat-label">Live sample websites</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="17">17</span>
+        <span class="stat-label">Kinds of businesses</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">$299</span>
+        <span class="stat-label">Websites start at</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">Free</span>
+        <span class="stat-label">Sample before you pay</span>
       </div>
     </div>
   </section>
 
-  <!-- ===== Trust strip: plain facts a visitor can check ===== -->
-  <div class="trust-strip">
-    <div class="trust-item">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="8.4,12.3 11,14.9 15.6,9.9"/></svg>
-      10 live sample websites
-    </div>
-    <div class="trust-item">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="8.4,12.3 11,14.9 15.6,9.9"/></svg>
-      10 kinds of businesses
-    </div>
-    <div class="trust-item">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="8.4,12.3 11,14.9 15.6,9.9"/></svg>
-      Free sample before you pay
-    </div>
-    <div class="trust-item">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="8.4,12.3 11,14.9 15.6,9.9"/></svg>
-      Price agreed before I start
+  <!-- ===== Marquee: the kinds of businesses covered ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Coffee Shops</span><i></i><span>Restaurants</span><i></i><span>Plumbers</span><i></i><span>Dentists</span><i></i><span>Barbershops</span><i></i><span>Gyms</span><i></i><span>Auto Repair</span><i></i><span>Pet Grooming</span><i></i><span>Home Cleaning</span><i></i><span>Real Estate</span><i></i><span>Salons &amp; Spas</span><i></i><span>Tattoo Studios</span><i></i><span>Food Trucks</span><i></i><span>Electricians &amp; HVAC</span><i></i><span>Martial Arts</span><i></i><span>Auto Detailing</span><i></i><span>Pressure Washing</span><i></i>
+      <span>Coffee Shops</span><i></i><span>Restaurants</span><i></i><span>Plumbers</span><i></i><span>Dentists</span><i></i><span>Barbershops</span><i></i><span>Gyms</span><i></i><span>Auto Repair</span><i></i><span>Pet Grooming</span><i></i><span>Home Cleaning</span><i></i><span>Real Estate</span><i></i><span>Salons &amp; Spas</span><i></i><span>Tattoo Studios</span><i></i><span>Food Trucks</span><i></i><span>Electricians &amp; HVAC</span><i></i><span>Martial Arts</span><i></i><span>Auto Detailing</span><i></i><span>Pressure Washing</span><i></i>
     </div>
   </div>
 
-  <!-- ===== Services: what a client can buy ===== -->
+  <!-- ===== Services ===== -->
   <section class="section" id="services">
     <p class="kicker reveal">Services</p>
     <h2 class="reveal">What I can build for your business</h2>
     <div class="cards">
-      <article class="card reveal">
+      <article class="card service-card reveal">
+        <p class="card-num">01</p>
         <div class="card-icon" aria-hidden="true">
           <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><line x1="3" y1="8.5" x2="21" y2="8.5"/><line x1="6" y1="6.2" x2="6.01" y2="6.2"/><line x1="9" y1="6.2" x2="9.01" y2="6.2"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
         </div>
         <h3>Business Website</h3>
         <p>A proper website for your shop — your story, your photos, your opening hours, and a contact page that works. Built for phones first, because that's where your customers will see it.</p>
       </article>
-      <article class="card reveal">
+      <article class="card service-card reveal" style="--d:.07s">
+        <p class="card-num">02</p>
         <div class="card-icon" aria-hidden="true">
           <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><line x1="9" y1="6" x2="20" y2="6"/><line x1="9" y1="12" x2="20" y2="12"/><line x1="9" y1="18" x2="20" y2="18"/><line x1="4" y1="6" x2="4.01" y2="6"/><line x1="4" y1="12" x2="4.01" y2="12"/><line x1="4" y1="18" x2="4.01" y2="18"/></svg>
         </div>
         <h3>Services &amp; Prices Page</h3>
         <p>Your services and prices online, with photos, in a layout people can actually read on a small screen. For a restaurant that is the menu; for a salon, the price list; for a plumber, the services and call-out charges. Fewer "how much?" calls — more people walking in already knowing what they want.</p>
       </article>
-      <article class="card reveal">
+      <article class="card service-card reveal" style="--d:.14s">
+        <p class="card-num">03</p>
         <div class="card-icon" aria-hidden="true">
           <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.4-6.5-10.2A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.8C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.3"/></svg>
         </div>
@@ -101,28 +115,32 @@
     </div>
   </section>
 
-  <!-- ===== Work: proof, not promises ===== -->
+  <!-- ===== Work ===== -->
   <section class="section section-alt" id="work">
     <p class="kicker reveal">My Work</p>
-    <h2 class="reveal">Things I've actually built</h2>
+    <h2 class="reveal">Sample websites I've built</h2>
+    <p class="section-lede reveal">Every site below is live. Open the one closest to your kind of business — yours would carry your name, your prices and your photos.</p>
 
     <article class="work-feature reveal">
+      <div class="work-feature-img">
+        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=1000&auto=format&fit=crop" alt="A latte being poured at the Maple &amp; Bean coffee shop demo website">
+        <span class="demo-cat">Coffee Shop</span>
+      </div>
       <div class="work-feature-text">
-        <p class="work-tag">Sample project — coffee shop website</p>
+        <p class="work-tag">Featured sample — coffee shop website</p>
         <h3>Maple &amp; Bean Coffee Co.</h3>
         <p>This is a demo I built for a fictional coffee shop, so you can see exactly what I'd make for you. It has a full menu with photos and prices, reviews, opening hours that highlight today, and big call and directions buttons for people in a hurry. Yours would have your name, your menu, and your photos.</p>
-        <a class="btn btn-main" href="https://waqas307-tech.github.io/maple-bean-demo/" target="_blank" rel="noopener">View Live Website</a>
+        <ul class="work-list">
+          <li>Menu with photos &amp; prices</li>
+          <li>Reviews &amp; star ratings</li>
+          <li>Opening hours, highlighted for today</li>
+          <li>One-tap call &amp; directions</li>
+          <li>Special offers section</li>
+        </ul>
+        <a class="btn btn-gold" href="https://waqas307-tech.github.io/maple-bean-demo/" target="_blank" rel="noopener">View Live Website</a>
       </div>
-      <ul class="work-list">
-        <li>Menu with photos &amp; prices</li>
-        <li>Reviews &amp; star ratings</li>
-        <li>Opening hours, highlighted for today</li>
-        <li>One-tap call &amp; directions</li>
-        <li>Special offers section</li>
-      </ul>
     </article>
 
-    <!-- Demo websites, by business type: a shop owner should see their own kind of business here -->
     <div class="cards">
       <article class="card demo-card reveal">
         <div class="demo-thumb">
@@ -130,31 +148,31 @@
           <span class="demo-cat">Restaurant</span>
         </div>
         <div class="demo-body">
-          <h3>Ember &amp; Oak — Restaurant</h3>
-          <p>A family restaurant in Austin: full menu with photos and prices, table booking, reviews and opening hours. The same care as the coffee-shop demo, for a different kind of business.</p>
-          <p class="demo-link"><a href="https://waqas307-tech.github.io/ember-oak-demo/" target="_blank" rel="noopener">View live website</a></p>
+          <h3>Ember &amp; Oak</h3>
+          <p>A family restaurant in Austin: full menu with photos and prices, call to book a table, reviews and opening hours.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/ember-oak-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
         </div>
       </article>
-      <article class="card demo-card reveal">
+      <article class="card demo-card reveal" style="--d:.06s">
         <div class="demo-thumb">
           <img src="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?q=80&w=800&auto=format&fit=crop" alt="A plumber at work, from the FlowRight Plumbing demo website" loading="lazy">
           <span class="demo-cat">Plumber</span>
         </div>
         <div class="demo-body">
-          <h3>FlowRight Plumbing — Home services</h3>
+          <h3>FlowRight Plumbing</h3>
           <p>A plumber's website in Austin: services with clear prices, a 24/7 emergency call button, and reviews from local homeowners.</p>
-          <p class="demo-link"><a href="https://waqas307-tech.github.io/flowright-plumbing-demo/" target="_blank" rel="noopener">View live website</a></p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/flowright-plumbing-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
         </div>
       </article>
-      <article class="card demo-card reveal">
+      <article class="card demo-card reveal" style="--d:.12s">
         <div class="demo-thumb">
           <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=800&auto=format&fit=crop" alt="A bright dental treatment room, from the BrightPath Dental demo website" loading="lazy">
           <span class="demo-cat">Dentist</span>
         </div>
         <div class="demo-body">
-          <h3>BrightPath Dental — Clinic</h3>
-          <p>A dentist's website: treatments and prices, appointment booking, patient reviews and directions — calm and easy to read.</p>
-          <p class="demo-link"><a href="https://waqas307-tech.github.io/brightpath-dental-demo/" target="_blank" rel="noopener">View live website</a></p>
+          <h3>BrightPath Dental</h3>
+          <p>A dentist's website: treatments and prices, call for an appointment, patient reviews and directions — calm and easy to read.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/brightpath-dental-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
         </div>
       </article>
       <article class="card demo-card reveal">
@@ -163,31 +181,31 @@
           <span class="demo-cat">Barbershop</span>
         </div>
         <div class="demo-body">
-          <h3>Sharp &amp; Co. Barbers — Barbershop</h3>
-          <p>A barbershop's website: haircut and shave prices, walk-ins welcome, barbers and photos of real work.</p>
-          <p class="demo-link"><a href="https://waqas307-tech.github.io/sharp-co-barbers-demo/" target="_blank" rel="noopener">View live website</a></p>
+          <h3>Sharp &amp; Co. Barbers</h3>
+          <p>A barbershop's website: haircut and shave prices, the barbers, walk-ins welcome, and photos of real work.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/sharp-co-barbers-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
         </div>
       </article>
-      <article class="card demo-card reveal">
+      <article class="card demo-card reveal" style="--d:.06s">
         <div class="demo-thumb">
           <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop" alt="The gym floor, from the IronWorks Fitness demo website" loading="lazy">
           <span class="demo-cat">Gym</span>
         </div>
         <div class="demo-body">
-          <h3>IronWorks Fitness — Gym</h3>
+          <h3>IronWorks Fitness</h3>
           <p>A gym's website: classes, membership prices, trainers and a free first week.</p>
-          <p class="demo-link"><a href="https://waqas307-tech.github.io/ironworks-fitness-demo/" target="_blank" rel="noopener">View live website</a></p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/ironworks-fitness-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
         </div>
       </article>
-      <article class="card demo-card reveal">
+      <article class="card demo-card reveal" style="--d:.12s">
         <div class="demo-thumb">
           <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?q=80&w=800&auto=format&fit=crop" alt="A mechanic at work, from the Precision Auto Care demo website" loading="lazy">
           <span class="demo-cat">Auto Repair</span>
         </div>
         <div class="demo-body">
-          <h3>Precision Auto Care — Auto repair</h3>
+          <h3>Precision Auto Care</h3>
           <p>An auto repair shop's website: oil change and brake prices, warranty, and a free inspection offer.</p>
-          <p class="demo-link"><a href="https://waqas307-tech.github.io/precision-auto-care-demo/" target="_blank" rel="noopener">View live website</a></p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/precision-auto-care-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
         </div>
       </article>
       <article class="card demo-card reveal">
@@ -196,41 +214,118 @@
           <span class="demo-cat">Pet Grooming</span>
         </div>
         <div class="demo-body">
-          <h3>The Pampered Paw — Pet grooming</h3>
-          <p>A pet grooming salon's website: grooming prices by service, gentle-care promises, and photos of happy dogs.</p>
-          <p class="demo-link"><a href="https://waqas307-tech.github.io/pampered-paw-demo/" target="_blank" rel="noopener">View live website</a></p>
+          <h3>The Pampered Paw</h3>
+          <p>A pet grooming salon's website: grooming prices by service, gentle-care notes, and photos of happy dogs.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/pampered-paw-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
         </div>
       </article>
-      <article class="card demo-card reveal">
+      <article class="card demo-card reveal" style="--d:.06s">
         <div class="demo-thumb">
           <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop" alt="A bright, clean home, from the BrightNest Home Cleaning demo website" loading="lazy">
           <span class="demo-cat">Home Cleaning</span>
         </div>
         <div class="demo-body">
-          <h3>BrightNest Home Cleaning — Cleaning</h3>
+          <h3>BrightNest Home Cleaning</h3>
           <p>A home cleaning service's website: prices by home size, a free quote form, and a first-clean discount.</p>
-          <p class="demo-link"><a href="https://waqas307-tech.github.io/brightnest-cleaning-demo/" target="_blank" rel="noopener">View live website</a></p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/brightnest-cleaning-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
         </div>
       </article>
-      <article class="card demo-card reveal">
+      <article class="card demo-card reveal" style="--d:.12s">
         <div class="demo-thumb">
           <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=800&auto=format&fit=crop" alt="A home listed for sale, from the Sarah Mitchell real estate demo website" loading="lazy">
           <span class="demo-cat">Real Estate</span>
         </div>
         <div class="demo-body">
-          <h3>Sarah Mitchell, Realtor — Real estate</h3>
+          <h3>Sarah Mitchell, Realtor</h3>
           <p>A real estate agent's website: featured homes with prices, a free home valuation, and areas served.</p>
-          <p class="demo-link"><a href="https://waqas307-tech.github.io/keystone-realty-demo/" target="_blank" rel="noopener">View live website</a></p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/keystone-realty-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
         </div>
       </article>
-      <article class="card reveal">
+      <article class="card demo-card reveal">
+        <div class="demo-thumb">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800&auto=format&fit=crop" alt="Inside the Juniper &amp; Rose salon, from the salon and spa demo website" loading="lazy">
+          <span class="demo-cat">Salon &amp; Spa</span>
+        </div>
+        <div class="demo-body">
+          <h3>Juniper &amp; Rose Salon and Spa</h3>
+          <p>A salon and spa website: a full price list with service times, the stylist team, facials and massage, and a free gloss finish on a first colour appointment.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/juniper-rose-salon-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
+        </div>
+      </article>
+      <article class="card demo-card reveal" style="--d:.06s">
+        <div class="demo-thumb">
+          <img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?q=80&w=800&auto=format&fit=crop" alt="A tattoo artist at work, from the Copper &amp; Crow tattoo studio demo website" loading="lazy">
+          <span class="demo-cat">Tattoo Studio</span>
+        </div>
+        <div class="demo-body">
+          <h3>Copper &amp; Crow Tattoo Co.</h3>
+          <p>A tattoo studio website: four artists with their styles and hourly rates, deposit and aftercare rules, and a gallery of finished work.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/copper-crow-tattoo-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
+        </div>
+      </article>
+      <article class="card demo-card reveal" style="--d:.12s">
+        <div class="demo-thumb">
+          <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=80&w=800&auto=format&fit=crop" alt="Tacos from the Taco the Town food truck demo website" loading="lazy">
+          <span class="demo-cat">Food Truck</span>
+        </div>
+        <div class="demo-body">
+          <h3>Taco the Town</h3>
+          <p>A taco truck website: a full menu with prices, a weekly schedule showing where the truck is today, and catering prices.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/taco-the-town-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
+        </div>
+      </article>
+      <article class="card demo-card reveal">
+        <div class="demo-thumb">
+          <img src="https://images.pexels.com/photos/27928762/pexels-photo-27928762.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="An electrician working on a breaker panel, from the Amp &amp; Air demo website" loading="lazy">
+          <span class="demo-cat">Electrician &amp; HVAC</span>
+        </div>
+        <div class="demo-body">
+          <h3>Amp &amp; Air</h3>
+          <p>An electrician and HVAC website: priced services for both trades, a $99 tune-up offer, and a monthly maintenance plan.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/amp-air-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
+        </div>
+      </article>
+      <article class="card demo-card reveal" style="--d:.06s">
+        <div class="demo-thumb">
+          <img src="https://p3.hippopx.com/preview/144/577/martial-arts-dojo-black-belt-sensei-young-students-white-gi-karate-training-brick-wall-indoor-group-lesson.jpg" alt="A karate class in a dojo, from the Hill Country Karate Academy demo website" loading="lazy">
+          <span class="demo-cat">Martial Arts</span>
+        </div>
+        <div class="demo-body">
+          <h3>Hill Country Karate Academy</h3>
+          <p>A karate academy website: classes by age group, a weekly schedule, the belt journey, and a $99 intro month with the uniform included.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/hill-country-karate-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
+        </div>
+      </article>
+      <article class="card demo-card reveal" style="--d:.12s">
+        <div class="demo-thumb">
+          <img src="https://images.pexels.com/photos/6873008/pexels-photo-6873008.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="A car covered in wash foam, from the GlossHaus detailing demo website" loading="lazy">
+          <span class="demo-cat">Auto Detailing</span>
+        </div>
+        <div class="demo-body">
+          <h3>GlossHaus Detailing Studio</h3>
+          <p>An auto detailing studio website: packages priced by vehicle size, ceramic coating with warranty years, and priced add-ons.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/glosshaus-detailing-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
+        </div>
+      </article>
+      <article class="card demo-card reveal">
+        <div class="demo-thumb">
+          <img src="https://images.pexels.com/photos/14965464/pexels-photo-14965464.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Pressure washing a stone surface, from the HydroLine demo website" loading="lazy">
+          <span class="demo-cat">Pressure Washing</span>
+        </div>
+        <div class="demo-body">
+          <h3>HydroLine Pressure Washing</h3>
+          <p>A pressure washing website: flat prices per surface, a house-and-driveway bundle, and quotes from photos you text in.</p>
+          <p class="demo-link"><a href="https://waqas307-tech.github.io/hydroline-pressure-washing-demo/" target="_blank" rel="noopener">View live website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
+        </div>
+      </article>
+      <article class="card cta-card reveal" style="--d:.06s">
         <h3>Your business here?</h3>
         <p>If your kind of business is not listed yet, message me — I will build a free sample homepage for your business first, so you can judge my work before you pay anything.</p>
-        <p><a href="https://ig.me/m/waqasali.webdesign" target="_blank" rel="noopener">Ask for a free sample</a></p>
+        <p class="demo-link"><a href="https://ig.me/m/waqasali.webdesign" target="_blank" rel="noopener">Ask for a free sample <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13,6 19,12 13,18"/></svg></a></p>
       </article>
     </div>
 
-    <div class="cards">
+    <div class="cards cards-two">
       <article class="card reveal">
         <div class="card-icon" aria-hidden="true">
           <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><polygon points="10.5,9.5 15.5,12 10.5,14.5" fill="currentColor" stroke="none"/></svg>
@@ -238,14 +333,7 @@
         <h3>Glass FX Studio</h3>
         <p>I build software too. Glass FX Studio is my own app for making 4K videos and designs, which I sell on Adobe Stock. It's a much bigger project, and it taught me most of what I now use on client websites.</p>
       </article>
-      <article class="card reveal">
-        <div class="card-icon" aria-hidden="true">
-          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><polyline points="8.5,12.5 11,15 15.5,9.5"/></svg>
-        </div>
-        <h3>To-Do App</h3>
-        <p>A small JavaScript project from when I was learning — a simple to-do app. Nothing fancy, but it's honest work, and it sharpened the basics I use every day.</p>
-      </article>
-      <article class="card reveal">
+      <article class="card reveal" style="--d:.07s">
         <div class="card-icon" aria-hidden="true">
           <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6.5A2.5 2.5 0 0 1 11.5 4h1A2.5 2.5 0 0 1 15 6.5V8"/><line x1="3" y1="13" x2="21" y2="13"/></svg>
         </div>
@@ -255,52 +343,67 @@
     </div>
   </section>
 
-  <!-- ===== About: honest and short ===== -->
+  <!-- ===== About ===== -->
   <section class="section" id="about">
-    <p class="kicker reveal">About Me</p>
-    <h2 class="reveal">No agency. You talk to me, I do the work.</h2>
-    <p class="about-text reveal">I'm Waqas Ali. I'm studying software engineering here in Pakistan, and I design websites for small businesses alongside my studies. There's no team and no middleman — when you send a message, I'm the one who replies, and I'm the one who builds your site. I keep things simple: we agree the price before I start, you get to see a sample before you commit to anything, and I don't disappear once the site is live.</p>
-    <div class="skills reveal">
-      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Website Design</span><span>Google Maps for Business</span>
+    <div class="about-grid">
+      <div class="about-photo reveal">
+        <img src="waqas-portrait.jpg" alt="Portrait of Waqas Ali, web designer">
+      </div>
+      <div class="about-copy">
+        <p class="kicker reveal">About Me</p>
+        <h2 class="reveal">No agency. You talk to me, I do the work.</h2>
+        <p class="about-text reveal">I'm Waqas Ali. I'm studying software engineering here in Pakistan, and I design websites for small businesses alongside my studies. There's no team and no middleman — when you send a message, I'm the one who replies, and I'm the one who builds your site. I keep things simple: we agree the price before I start, you get to see a sample before you commit to anything, and I don't disappear once the site is live.</p>
+        <div class="skills reveal">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Website Design</span><span>Google Maps for Business</span>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ===== How it works: the honest process, in three steps ===== -->
-  <section class="section" id="how">
+  <!-- ===== How it works ===== -->
+  <section class="section section-alt" id="how">
     <p class="kicker reveal">How it works</p>
     <h2 class="reveal">Simple, and agreed before I start</h2>
     <div class="cards">
       <article class="card reveal">
-        <h3>1. Free sample</h3>
+        <p class="card-num">01</p>
+        <h3>Free sample</h3>
         <p>I build a free sample homepage for your business first. You look at it, take your time, and only say yes if you like it.</p>
       </article>
-      <article class="card reveal">
-        <h3>2. Half first, half on delivery</h3>
+      <article class="card reveal" style="--d:.07s">
+        <p class="card-num">02</p>
+        <h3>Half first, half on delivery</h3>
         <p>We agree the price before I start. You pay half first and half when your website is live and you are happy with it.</p>
       </article>
-      <article class="card reveal">
-        <h3>3. Your website, live</h3>
+      <article class="card reveal" style="--d:.14s">
+        <p class="card-num">03</p>
+        <h3>Your website, live</h3>
         <p>Your name, your photos, your prices — live on the internet, with Google Maps set up so nearby customers can find you.</p>
       </article>
     </div>
-    <!-- Confirm before publishing: the agreed price was $299 for the first 2 clients, then $499-$699. This line says "starting at $299" — keep it only if Waqas agrees to show the price. -->
-    <p class="about-text reveal">Websites start at $299.</p>
+    <p class="price-line reveal">Websites start at <em>$299</em>.</p>
   </section>
 
-  <!-- ===== Contact: one clear action ===== -->
+  <!-- ===== Contact ===== -->
   <section class="contact reveal" id="contact">
     <h2>Want to see what your shop's website could look like?</h2>
-    <p>Send me a message on Instagram and I'll build you a <strong>free sample homepage</strong> for your business. Look at it, take your time, and only say yes if you like it. That's it — no pressure from me.</p>
-    <a class="btn btn-light" href="https://ig.me/m/waqasali.webdesign" target="_blank" rel="noopener">Message Me on Instagram</a>
-    <p class="contact-handle">@waqasali.webdesign</p>
-    <p class="contact-handle">Find me here: <a href="https://www.instagram.com/waqasali.webdesign/" target="_blank" rel="noopener">Instagram</a><!-- Facebook Page link goes here once the Page is created — do not publish a "#" link. LinkedIn / TikTok only if Waqas has them. --></p>
+    <p>Send me a message and I'll build you a <strong>free sample homepage</strong> for your business. Look at it, take your time, and only say yes if you like it. That's it — no pressure from me.</p>
+    <div class="contact-btns">
+      <a class="btn btn-gold" href="https://ig.me/m/waqasali.webdesign" target="_blank" rel="noopener">Message Me on Instagram</a>
+      <a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61597177431473" target="_blank" rel="noopener">Find Me on Facebook</a>
+    </div>
+    <p class="contact-handle">Instagram: <a href="https://www.instagram.com/waqasali.webdesign/" target="_blank" rel="noopener">@waqasali.webdesign</a> &nbsp;·&nbsp; Facebook: <a href="https://www.facebook.com/profile.php?id=61597177431473" target="_blank" rel="noopener">Waqas Ali - Web Designer</a></p>
   </section>
 
   <footer class="footer">
-    <p>© <span id="year">2026</span> Waqas Ali — Web Designer. &nbsp;·&nbsp; <a href="https://www.instagram.com/waqasali.webdesign/" target="_blank" rel="noopener">Instagram</a></p>
+    <p>© <span id="year">2026</span> Waqas Ali — Web Designer. &nbsp;·&nbsp; <a href="https://www.instagram.com/waqasali.webdesign/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/profile.php?id=61597177431473" target="_blank" rel="noopener">Facebook</a></p>
   </footer>
 
+  <!-- Sticky contact bar, phones only -->
+  <div class="sticky-cta">
+    <a href="https://ig.me/m/waqasali.webdesign" target="_blank" rel="noopener">Get a Free Sample Homepage</a>
+  </div>
+
   <script src="script.js"></script>
-  <!-- script = the small JavaScript file for the menu and animations -->
 </body>
 </html>
